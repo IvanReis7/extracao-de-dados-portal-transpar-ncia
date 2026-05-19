@@ -1,0 +1,22 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+dist/
+.pytest_cache/
+.ruff_cache/
+.basedpyright/
+logs/
+
+# Arquivos de download e extração
+downloaded_files/
+dados_extraidos/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
